@@ -1,6 +1,3 @@
-# Monochrome icons
-
-> [!NOTE]
 > **TL;DR** for newbies
 >
 > The written here is not required to know for creating monochrome icons. All you need to know are a few things:
@@ -65,7 +62,7 @@ Here is a list of colors and corresponding CSS classes that you should use in th
 
 \* for panel icons only
 
-> [!NOTE]
+> **NOTE**
 > Don't need to add these classes manually. After running `./prepare.sh` script, these colors will be automatically replaced with `fill:currentColor` and the corresponding CSS class will be added.
 
 
@@ -97,7 +94,7 @@ As you can see, GTK do not provide separate color as an accent color, so we use 
 
 [[/assets/papirus-symbolic-icon-colors.png|alt=papirus-symbolic-icon-colors]]
 
-> [!NOTE]
+> **NOTE**
 > No need to add these classes manually. After running `./prepare.sh` script, these CSS classes will be automatically added to objects.
 
 Be aware of the following:
