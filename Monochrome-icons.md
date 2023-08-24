@@ -17,7 +17,7 @@ Monochrome icons are icons with limited numbers of colors, which are located in 
 - 24x24/panel/
 - symbolic/
 
-These icons have ability to change its colors to adapt current system color scheme. All the monochrome icons can be split into two groups, each group has its own rules. There are [[#KDE ColorScheme]] and [[#Symbolic icons]].
+These icons have ability to change its colors to adapt current system color scheme. All the monochrome icons can be split into two groups, each group has its own rules. There are [KDE Color Scheme](Monochrome-icons#kde-color-scheme) and [Symbolic icons](Monochrome-icons#symbolic-icons).
 
 ## KDE Color Scheme
 
