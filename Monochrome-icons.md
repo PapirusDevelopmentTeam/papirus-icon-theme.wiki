@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **TL;DR** for newbies
-> 
+>
 > The written here is not required to know for creating monochrome icons. All you need to know are a few things:
 > 1. Create monochrome icons from templates only
 > 2. Use colors from palettes below
@@ -60,7 +60,7 @@ Here is a list of colors and corresponding CSS classes that you should use in th
 | Warning  | `#ff9800`                                   | `ColorScheme-NeutralText`  | used to draw attention when another role is not appropriate; e.g. warnings, to indicate secure/encrypted content, etc           |
 | Error    | `#f44336`                                   | `ColorScheme-NegativeText` | used for errors, failure notices, notifications that an action may be dangerous (e.g. unsafe web page or security context), etc |
 
-![[papirus-kde-color-scheme-colors.png]]
+[[/assets/papirus-kde-color-scheme-colors.png|alt=papirus-kde-color-scheme-colors]]
 
 
 \* for panel icons only
@@ -95,7 +95,7 @@ Here is a list of colors and CSS classes that you should use in the symbolic ico
 
 As you can see, GTK do not provide separate color as an accent color, so we use `warning` class for it.
 
-![[papirus-symbolic-icon-colors.png]]
+[[/assets/papirus-symbolic-icon-colors.png|alt=papirus-symbolic-icon-colors]]
 
 > [!NOTE]
 > No need to add these classes manually. After running `./prepare.sh` script, these CSS classes will be automatically added to objects.
