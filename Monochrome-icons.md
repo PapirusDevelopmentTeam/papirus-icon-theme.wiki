@@ -63,7 +63,7 @@ Here is a list of colors and corresponding CSS classes that you should use in th
 \* for panel icons only
 
 > **NOTE**
-> Don't need to add these classes manually. After running `./prepare.sh` script, these colors will be automatically replaced with `fill:currentColor` and the corresponding CSS class will be added.
+> No need to add these classes manually. After running `./prepare.sh` script, these colors will be automatically replaced with `fill:currentColor` and the corresponding CSS class will be added.
 
 
 #### How to disable KDE Color Scheme for an icon theme
