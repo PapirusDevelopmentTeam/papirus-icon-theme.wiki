@@ -2,6 +2,14 @@
 
 This is a basic, and maybe, most important concept of Papirus icon theme. Pixel alignment in icon design refers to the precise arrangement of elements within an icon along the pixel grid. It ensures that the element's edges and details align with the pixels, creating a sharp and clean appearance, especially at smaller sizes. By adhering to pixel alignment, designers can avoid blurry or distorted visuals, resulting in a more polished and professional icon that will be consistent across different screens, with HiDPI and without.
 
+Here is an example how the icon will be rendered with pixel alignment:
+
+[[/assets/pixel_alignment_ok.png|alt=Pixel alignment is OK]]
+
+and without:
+
+[[/assets/pixel_alignment_missing.png|alt=Pixel alignment is missing]]
+
 ## Recommended steps for creating an icon set
 
 ```mermaid
