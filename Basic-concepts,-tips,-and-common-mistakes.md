@@ -2,6 +2,17 @@
 
 This is a basic, and maybe, most important concept of Papirus icon theme. Pixel alignment in icon design refers to the precise arrangement of elements within an icon along the pixel grid. It ensures that the element's edges and details align with the pixels, creating a sharp and clean appearance, especially at smaller sizes. By adhering to pixel alignment, designers can avoid blurry or distorted visuals, resulting in a more polished and professional icon that will be consistent across different screens, with HiDPI and without.
 
+## Recommended steps for creating an icon set
+
+```mermaid
+flowchart TD
+	48(("48px")) ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Scale down by 2 times the group and margins to edge\n3. Resize SVG to 24x24 [Ctrl+Shift+D]\n4. Ungroup it [Ctrl+Shift+G]\n5. Fix size of objects and align them to the pixel grid\n6. Save it as 24px"| 24(("24px"))
+	24 ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Move the group 1px up and 1px left [Up] then [Left]\n3. Resize SVG to 22x22 [Ctrl+Shift+D]\n4. Save it as 22px"| 22(("22px"))
+	24 ==>|"1. Resize SVG to 32x32 [Ctrl+Shift+D]\n2. Resize objects with pixel grid to fill 28x28px canvas\n3. Recreate all light outlines and shadows in 1px height\n4. Save it as 32px"| 32(("32px"))
+	32 ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Scale up by 2 times the group and margins to edge\n3. Resize SVG to 64x64 [Ctrl+Shift+D]\n4. Ungroup it [Ctrl+Shift+G]\n5. Recreate all light outlines and shadows in 1px height\n6. Save it as 64px"| 64(("64px"))
+	24 ==>|"1. Resize SVG to 16x16 [Ctrl+Shift+D]\n2. Simplify the icon by removing the light outlines and shadows\n3. Resize all objects to fit them to canvas\n4. Save it as 16px"| =16(("16px"))
+```
+
 ## Objects vs strokes vs paths
 
 Follow these recommendations to choose between objects (rect and circle), strokes, and paths.
