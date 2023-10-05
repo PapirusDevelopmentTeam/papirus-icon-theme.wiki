@@ -18,7 +18,7 @@ Here is an example how the 16px icon will be rendered for 12px, 16px, 24px, and 
 
 [[/assets/svg_scaling_example.png|alt=SVG scaling example]]
 
-As you can see, only 1x and 2x scaling looks great. Others look blurry because of lack of [[pixel alignment]].
+As you can see, only 1x and 2x scaling looks great. Others look blurry because of lack of [pixel alignment](#pixel-alignment).
 
 ## Recommended steps for creating an icon set
 
