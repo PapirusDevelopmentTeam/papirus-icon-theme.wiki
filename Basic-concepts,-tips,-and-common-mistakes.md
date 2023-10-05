@@ -10,6 +10,16 @@ and without:
 
 [[/assets/pixel_alignment_missing.png|alt=Pixel alignment is missing]]
 
+## Multiple icon sizes
+
+You maybe heard that SVG is a vector graphic format, and it's perfectly scaling to any size. The second part is more of a myth. It remains true when SVG is scaled 2x, 3x, or more times, but not 1.5x, or 0.75x times.
+
+Here is an example how the 16px icon will be rendered for 12px, 16px, 24px, and 32px:
+
+[[/assets/svg_scaling_example.png|alt=SVG scaling example]]
+
+As you can see, only 1x and 2x scaling looks great. Others look blurry because of lack of [[pixel alignment]].
+
 ## Recommended steps for creating an icon set
 
 ```mermaid
