@@ -38,7 +38,7 @@ for d (${(s/:/)XDG_DATA_DIRS}); grep -irl "App Name" $d/applications
 
 To fix hardcoded application icon, we will use `desktop-file-install` command, which part of **desktop-file-utils** package, make sure you have installed it if the command is missing. Of course, we can use `desktop-file-edit` instead, but we'll copy a desktop file to `$HOME/.local/share/applications/` to avoid overriding our changes after an app update.
 
-The second important thing we need is the name of app icon in Papirus icon theme. You can use the search box on [Files page](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme?search=1), `find`, or [`fd`](https://github.com/sharkdp/fd) commands locally.
+The second important thing we need is the name of app icon in Papirus icon theme. You can use the search box on [File Finder](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/find/master), `find`, or [`fd`](https://github.com/sharkdp/fd) commands locally.
 
 > **NOTE:**
 >
