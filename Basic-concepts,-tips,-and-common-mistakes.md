@@ -1,49 +1,49 @@
 ## Pixel alignment
 
-This is a basic, and maybe, most important concept of Papirus icon theme. Pixel alignment in icon design refers to the precise arrangement of elements within an icon along the pixel grid (<kbd>Shift-3</kbd> in Inkscape). It ensures that the element's edges and details align with the pixels, creating a sharp and clean appearance, especially at smaller sizes. By adhering to pixel alignment, designers can avoid blurry or distorted visuals, resulting in a more polished and professional icon that will be consistent across different screens, with HiDPI and without.
+This is a basic and the most important concept of the Papirus icon theme. Pixel alignment in icon design refers to the precise arrangement of elements within an icon along the pixel grid (<kbd>Shift-3</kbd> in Inkscape). It ensures that the edges and details of the elements align with the physical pixels on a monitor, creating a sharp and clean appearance, especially at smaller sizes. By aligning pixels to the grid, designers can avoid blurry or distorted visuals. This results in a more polished and more professional icon that will look good regardless of the screen it is displayed on, HiDPI or not.
 
-Here is an example how the icon will be rendered with pixel alignment:
+Here is an example of how the icon will be rendered with pixel alignment:
 
 [[/assets/pixel_alignment_ok.png|alt=Pixel alignment is OK]]
 
-and without:
+and without it:
 
 [[/assets/pixel_alignment_missing.png|alt=Pixel alignment is missing]]
 
 ## Multiple icon sizes
 
-You maybe heard that SVG is a vector graphic format, and it's perfectly scaling to any size. The second part is more of a myth. It remains true when SVG is scaled 2x, 3x, or more times, but not 1.5x, or 0.75x times.
+You maybe heard that SVG is a vector graphic format and that it perfectly scales to any size. The latter is more of a myth. It's true when an SVG file has a scale of 2x, 3x, 4x, etc., but not when it has a scale such as 1.5x or 0.75x.
 
-Here is an example how the 16px icon will be rendered for 12px, 16px, 24px, and 32px:
+Here is an example of how the 16px icon will be rendered for 12px, 16px, 24px, and 32px:
 
 [[/assets/svg_scaling_example.png|alt=SVG scaling example]]
 
-As you can see, only 1x and 2x scaling looks great. Others look blurry because of lack of [pixel alignment](#pixel-alignment).
+As you can see, only 1x and 2x scaling looks great. Other values look blurry because they lack [pixel alignment](#pixel-alignment).
 
-## Recommended steps for creating an icon set
+## Recommended steps for creating a set of icons
 
 ```mermaid
 flowchart TD
-	48(("48px")) ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Scale down by 2 times the group and margins to edge\n3. Resize SVG to 24x24 [Ctrl+Shift+D]\n4. Ungroup it [Ctrl+Shift+G]\n5. Fix size of objects and align them to the pixel grid\n6. Save it as 24px"| 24(("24px"))
-	24 ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Move the group 1px up and 1px left [Up] then [Left]\n3. Resize SVG to 22x22 [Ctrl+Shift+D]\n4. Save it as 22px"| 22(("22px"))
-	24 ==>|"1. Resize SVG to 32x32 [Ctrl+Shift+D]\n2. Resize objects with pixel grid to fill 28x28px canvas\n3. Recreate all light outlines and shadows in 1px height\n4. Save it as 32px"| 32(("32px"))
-	32 ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Scale up by 2 times the group and margins to edge\n3. Resize SVG to 64x64 [Ctrl+Shift+D]\n4. Ungroup it [Ctrl+Shift+G]\n5. Recreate all light outlines and shadows in 1px height\n6. Save it as 64px"| 64(("64px"))
-	24 ==>|"1. Resize SVG to 16x16 [Ctrl+Shift+D]\n2. Simplify the icon by removing the light outlines and shadows\n3. Resize all objects to fit them to canvas\n4. Save it as 16px"| =16(("16px"))
+	48(("48px")) ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Scale the group and margins down 2 times to the edge\n3. Resize SVG to 24x24 [Ctrl+Shift+D]\n4. Ungroup it [Ctrl+Shift+G]\n5. Fix the size of the objects and align them to the 20x20 pixel grid with 2px margins (ignoring the bottom shadow)\n6. Save it as 24px"| 24(("24px"))
+	24 ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Move the group 1px up and 1px left [Up] then [Left]\n3. Resize SVG to 22x22 [Ctrl+Shift+D] so that it has 1px margins\n4. Save it as 22px"| 22(("22px"))
+	24 ==>|"1. Resize SVG to 32x32 [Ctrl+Shift+D]\n2. Resize the objects to fit the 28x28 pixel grid with 2px margins\n3. Recreate all light outlines and shadows in 1px height\n4. Save it as 32px"| 32(("32px"))
+	32 ==>|"1. Resize SVG to 64x64 [Ctrl+Shift+D]\n2. Group all objects [Ctrl+a] then [Ctrl+g]\n3. Scale the group and margins up 2 times to fit the 56x56 pixel grid with 4px margins\n4. Ungroup it [Ctrl+Shift+G]\n5. Recreate all light outlines and shadows in 1px height\n6. Save it as 64px"| 64(("64px"))
+	24 ==>|"1. Resize SVG to 16x16 [Ctrl+Shift+D]\n2. Simplify the icon by removing the light outlines and shadows\n3. Resize all objects to fit the 16x16 pixel grid with no margins\n4. Save it as 16px"| =16(("16px"))
 ```
 
 ## Objects vs strokes vs paths
 
-Follow these recommendations to choose between objects (rect and circle), strokes, and paths.
+Follow these recommendations to choose between objects (rectangles, circles, etc.), strokes, and paths.
 
-1. Do not convert rectangles with rounded corners to paths when it may be avoided.
-2. Convert two and more rectangles with the same colors if their corners are sharp.
+1. Do not convert rectangles with rounded corners to paths when it can be avoided.
+2. Convert two and more rectangles with the same colours if their corners are sharp.
 3. Try to avoid converting circles to paths.
 4. Do not convert strokes to paths when it can be avoided.
-5. Combine <kbd>Crtl-K</kbd> couple and more strokes with the same colors, and the same stroke-width into one.
+5. Combine <kbd>Crtl-K</kbd> strokes with the same colours and stroke-width.
 
 ## Common tips
 
-1. To avoid shadow overlapping for two or more objects, group them (<kbd>Ctrl+G</kbd>) and set opacity to the group instead of the objects. See shadow under > symbol in [utilities-x-terminal.svg](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/20230901/Papirus/48x48/apps/utilities-x-terminal.svg) icon.
+1. To prevent shadows/outlines from overlapping, group <kbd>Ctrl+G</kbd> them and set opacity to the whole group, not the individual objects. See shadow under > symbol in [utilities-x-terminal.svg](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/20230901/Papirus/48x48/apps/utilities-x-terminal.svg) icon.
 2. Never use text objects in icons, use symbols from [font.svg](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/tools/work/font.svg) file instead.
 3. Never use clipPath in icons.
-4. Enable snapping to the grid, and edges to snap objects and anchor points to the nearest pixel. This can help ensure precise alignment and prevent any accidental misalignment.
+4. Enable snapping to the grid and edges to snap objects and anchor points to the nearest pixel. It can help to achieve precise pixel alignment and prevents any accidental misalignment.
