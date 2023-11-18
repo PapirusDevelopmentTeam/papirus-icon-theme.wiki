@@ -68,7 +68,7 @@ Papirus icon theme, as a git repo, starts as part of [Papirus Suite](https://git
 2. papirus-dark
 3. papirus-black-panel
 
-**[Feb 13, 2015]**
+**[Feb 13, 2016]**
 
 Added two icon themes for GNOME-based Desktop Environments.
 
