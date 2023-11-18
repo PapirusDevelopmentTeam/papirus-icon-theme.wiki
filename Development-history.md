@@ -1,5 +1,65 @@
 This page displays the history of the development of this project, changes in its structure, and the location of its repositories. It has to help you find the previous version of an icon, or discover its history.
 
+**Flowchart**
+
+```mermaid
+flowchart TD
+
+subgraph s01["papirus-suite"]
+	subgraph p01["kde-pack"]
+		n01("papirus\n")
+		n01 <--> n03("papirus-dark\n")
+		n01 <--> n02("papirus-black-panel\n")
+		n02 --> n09>"Discontinued in May 30, 2016"]
+	end
+	
+	subgraph p02["gtk-icons"]
+		n05("Papirus-GTK\n")
+		n05 <--> n06("Papirus-Dark-GTK\n")
+		n01 -.-> n05
+	end
+end
+
+
+subgraph s02["papirus-icon-theme-kde"]
+	n10("papirus\n")
+	n10 <--> n12("papirus-dark\n")
+	n10 <--> n13("papirus-arc\n")
+	n10 <--> n14("papirus-arc-dark")
+	n13 --> n19>"Discontinued in Nov 27, 2016"]
+	n14 --> n19
+end
+
+
+subgraph s03["papirus-icon-theme-gtk"]
+	n25("Papirus-GTK\n")
+	n25 <--> n26("Papirus-Dark-GTK\n")
+	n25 <--> n27("Papirus-Arc-Dark-GTK\n")
+	n27 --> n29>"Discontinued in Aug 7, 2016"]
+end
+
+
+s01 ===> s02
+s01 ===> s03
+
+
+subgraph s04["papirus-icon-theme"]
+	n31("Papirus\n")
+	n31 <--> n32("ePapirus")
+	n31 <--> n33("ePapirus-Dark")
+	n31 <--> n34("Papirus-Dark\n")
+	n31 <--> n35("Papirus-Light\n")
+	n31 <--> n36("Papirus-Adapta\n")
+	n31 <--> n37("Papirus-Adapta-Nokto\n")
+	n36 --> n39>"Discontinued in Oct 14, 2018"]
+	n37 --> n39
+end
+
+s02 -.-> s04
+s03 ==> s04
+```
+
+
 **[Aug 15, 2015]**
 
 Papirus icon theme, as a git repo, starts as part of [Papirus Suite](https://github.com/varlesh/papirus-suite) monorepo. Discover it on our [archive](https://github.com/PapirusDevelopmentTeam/ARCHIVE/tree/papirus-suite). The icon theme based on an early version of [Paper icon theme](https://github.com/snwh/paper-icon-theme) with a goal to adapt Paper to KDE Plasma Desktop. And at the time, the repo contained 3 icon themes:
