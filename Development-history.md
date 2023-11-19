@@ -1,64 +1,32 @@
 This page displays the history of the development of this project, changes in its structure, and the location of its repositories. It has to help you find the previous version of an icon, or discover its history.
 
-**Flowchart**
+## Timeline
 
 ```mermaid
-flowchart TD
+gantt
 
-subgraph s01["papirus-suite"]
-	subgraph p01["kde-pack"]
-		n01("papirus\n")
-		n01 <--> n03("papirus-dark\n")
-		n01 <--> n02("papirus-black-panel\n")
-		n02 --> n09>"Discontinued in May 30, 2016"]
-	end
-	
-	subgraph p02["gtk-icons"]
-		n05("Papirus-GTK\n")
-		n05 <--> n06("Papirus-Dark-GTK\n")
-		n01 -.-> n05
-	end
-end
+title Papirus Project Timeline
+dateFormat YYYY-MM-DD
+axisFormat %Y
+tickInterval 1year
+todayMarker off
 
-
-subgraph s02["papirus-icon-theme-kde"]
-	n10("papirus\n")
-	n10 <--> n12("papirus-dark\n")
-	n10 <--> n13("papirus-arc\n")
-	n10 <--> n14("papirus-arc-dark")
-	n13 --> n19>"Discontinued in Nov 27, 2016"]
-	n14 --> n19
-end
-
-
-subgraph s03["papirus-icon-theme-gtk"]
-	n25("Papirus-GTK\n")
-	n25 <--> n26("Papirus-Dark-GTK\n")
-	n25 <--> n27("Papirus-Arc-Dark-GTK\n")
-	n27 --> n29>"Discontinued in Aug 7, 2016"]
-end
-
-
-s01 ===> s02
-s01 ===> s03
-
-
-subgraph s04["papirus-icon-theme"]
-	n31("Papirus\n")
-	n31 <--> n32("ePapirus")
-	n31 <--> n33("ePapirus-Dark")
-	n31 <--> n34("Papirus-Dark\n")
-	n31 <--> n35("Papirus-Light\n")
-	n31 <--> n36("Papirus-Adapta\n")
-	n31 <--> n37("Papirus-Adapta-Nokto\n")
-	n36 --> n39>"Discontinued in Oct 14, 2018"]
-	n37 --> n39
-end
-
-s02 -.-> s04
-s03 ==> s04
+papirus :done, 2015-08-15, 2016-11-27
+papirus-dark :done, 2015-08-15, 2016-11-27
+papirus-black-panel :done, 2015-08-15, 2016-05-13
+Papirus-GTK :done, papirus-gtk, 2016-02-13, 2016-11-27
+Papirus-Dark-GTK :done, papirus-dark-gtk, 2016-02-13, 2016-11-27
+Papirus-Arc-Dark-GTK :done, 2016-06-12, 2016-08-07
+papirus-arc :done, 2016-08-11, 2016-11-27
+papirus-arc-dark :done, 2016-08-11, 2016-11-27
+Papirus :active, after papirus-gtk, 2023-12-01
+Papirus-Dark :active, after papirus-dark-gtk, 2023-12-01
+ePapirus :active, 2016-12-22, 2023-12-01
+Papirus-Light :active, 2017-01-05, 2023-12-01
+Papirus-Adapta :done, 2017-09-16, 2018-10-14
+Papirus-Adapta-Nokto :done, 2017-09-19, 2018-10-14
+ePapirus-Dark :active, 2021-08-12, 2023-12-01
 ```
-
 
 **[Aug 15, 2015]**
 
@@ -108,7 +76,7 @@ Added two icon themes into [papirus-icon-theme-kde](https://github.com/PapirusDe
 
 **[Dec 22, 2016]**
 
-- Added ePapirus, a new derivative icon theme for Pantheon Desktop (developed for elementary OS).
+- Added ePapirus, a new derivative icon theme for [Pantheon Desktop](https://en.wikipedia.org/wiki/Elementary_OS#Pantheon_desktop_environment).
 
 **[Jan 5, 2017]**
 
@@ -129,4 +97,76 @@ Added two icon themes into [papirus-icon-theme-kde](https://github.com/PapirusDe
 
 **[Aug 12, 2021]**
 
-- Added ePapirus-Dark to support dark theme for Pantheon Desktop (developed for elementary OS).
+- Added ePapirus-Dark to support dark theme for [Pantheon Desktop](https://en.wikipedia.org/wiki/Elementary_OS#Pantheon_desktop_environment).
+
+## Visual history
+
+This chart is an attempt to visualize the complex development history of this project.
+
+```mermaid
+flowchart LR
+
+subgraph s01["papirus-suite"]
+	subgraph p01["kde-pack"]
+		n01("papirus\n")
+		n01 --> n03("papirus-dark\n")
+		n01 --> n02("papirus-black-panel\n")
+		n02 --> n09>"Discontinued in May 30, 2016"]
+	end
+
+	subgraph p02["gtk-icons"]
+		n05("Papirus-GTK\n")
+		n05 --> n06("Papirus-Dark-GTK\n")
+		n01 -.-> n05
+	end
+end
+
+
+subgraph s02["papirus-icon-theme-kde"]
+	n10("papirus\n")
+	n10 --> n12("papirus-dark\n")
+	n10 --> n13("papirus-arc\n")
+	n10 --> n14("papirus-arc-dark")
+	n13 --> n19>"Discontinued in Nov 27, 2016"]
+	n14 --> n19
+end
+
+
+n01 --> n10
+n03 --> n12
+
+
+subgraph s03["papirus-icon-theme-gtk"]
+	n25("Papirus-GTK\n")
+	n25 --> n26("Papirus-Dark-GTK\n")
+	n25 --> n27("Papirus-Arc-Dark-GTK\n")
+	n27 --> n29>"Discontinued in Aug 7, 2016"]
+end
+
+
+s01 ===> s02
+s01 ===> s03
+
+
+n05 --> n25
+n06 --> n26
+  
+
+subgraph s04["papirus-icon-theme"]
+	n31("Papirus\n")
+	n31 --> n32("ePapirus")
+	n31 --> n33("ePapirus-Dark")
+	n31 --> n34("Papirus-Dark\n")
+	n31 --> n35("Papirus-Light\n")
+	n31 --> n36("Papirus-Adapta\n")
+	n31 --> n37("Papirus-Adapta-Nokto\n")
+	n36 --> n39>"Discontinued in Oct 14, 2018"]
+	n37 --> n39
+end
+
+
+s03 ==> s04
+
+n25 --> n31
+n26 --> n34
+```
