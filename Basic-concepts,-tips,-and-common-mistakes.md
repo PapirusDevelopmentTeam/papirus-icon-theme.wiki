@@ -28,7 +28,7 @@ flowchart TD
 	24 ==>|"1. Group all objects [Ctrl+a] then [Ctrl+g]\n2. Move the group 1px up and 1px left [Up] then [Left]\n3. Resize SVG to 22x22 [Ctrl+Shift+D] so that it has 1px margins\n4. Save it as 22px"| 22(("22px"))
 	24 ==>|"1. Resize SVG to 32x32 [Ctrl+Shift+D]\n2. Resize the objects to fit the 28x28 pixel grid with 2px margins\n3. Recreate all light outlines and shadows in 1px height\n4. Save it as 32px"| 32(("32px"))
 	32 ==>|"1. Resize SVG to 64x64 [Ctrl+Shift+D]\n2. Group all objects [Ctrl+a] then [Ctrl+g]\n3. Scale the group and margins up 2 times to fit the 56x56 pixel grid with 4px margins\n4. Ungroup it [Ctrl+Shift+G]\n5. Recreate all light outlines and shadows in 1px height\n6. Save it as 64px"| 64(("64px"))
-	24 ==>|"1. Resize SVG to 16x16 [Ctrl+Shift+D]\n2. Simplify the icon by removing the light outlines and shadows\n3. Resize all objects to fit the 16x16 pixel grid with no margins\n4. Save it as 16px"| =16(("16px"))
+	24 ==>|"1. Resize SVG to 16x16 [Ctrl+Shift+D]\n2. Simplify the icon by removing the light outlines and shadows\n3. Resize all objects to fit the 16x16 pixel grid with no margins\n4. Save it as 16px"| 16(("16px"))
 ```
 
 ## Objects vs strokes vs paths
