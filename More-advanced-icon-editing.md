@@ -41,7 +41,7 @@ I've tried to "surround" most of a pixel in various key places to lead the eye. 
 
 Purists might complain about the inner blur inside the icon on the "S". However, the eye won't see that, and it gets the letter weight (boldness) correct alongside the other sizes. The horizontal lines of the S have a rhythmic layout which makes the shade of dark blue-grey between the parts of the S the same above and below its centreline.
 
-### Practical advice
+## Practical advice
 
 * It's the outer outlines of a shape as a whole that matter most
 * Make it hit as many horizontals and verticals as you can, especially at the outer edges
@@ -52,7 +52,7 @@ Purists might complain about the inner blur inside the icon on the "S". However,
    - Corners, ends, bends, inner lines.
    - This means putting as much of the shape as you can within one square pixel, to make that pixel as bright (or as dark) as you can
 
-### Making grids in Inkscape
+## Making grids in Inkscape
 
 You can have more than one grid active at a time in Inkscape. Choose _File → Document Properties_ in the menu, click on the _Grids_ tab in the dialog that appears, and click on _New_. You can then set the origin, spacing, and colour of the grid lines (or dots).
 
