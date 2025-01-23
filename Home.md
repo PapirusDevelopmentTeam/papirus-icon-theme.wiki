@@ -1,6 +1,4 @@
-Welcome to the papirus-icon-theme wiki!
-
-## Icon creation
+## How to create icons for Papirus
 
 * **[[Icon creation basics]]**
   - [[Pixel Alignment|Icon-creation-basics#pixel-alignment]]: why we align things to pixels
