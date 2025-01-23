@@ -1,4 +1,4 @@
-## How to create icons for Papirus
+## How to create Papirus icons
 
 * **[[Icon creation basics]]**
   - [[Pixel Alignment|Icon-creation-basics#pixel-alignment]]: why we align things to pixels
