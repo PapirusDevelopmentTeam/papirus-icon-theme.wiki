@@ -1,4 +1,4 @@
-Welcome to the Papirus icon theme's wiki! If you have any guides or instructions for fellow users of the theme, or other contributors, you can add it here.
+Welcome to the Papirus icon theme's wiki! You can add advice for fellow users of the theme or other contributors to these pages.
 
 > [!NOTE]
 > These pages can be edited freely by anyone, and we love to see new guides and sections. Please share what you learn here! We're really happy when somebody adds detailed notes and diagrams about how to do something tricky. New contributors can help out a lot just by correcting grammar and fixing typos.
