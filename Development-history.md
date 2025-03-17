@@ -19,13 +19,13 @@ Papirus-Dark-GTK :done, papirus-dark-gtk, 2016-02-13, 2016-11-27
 Papirus-Arc-Dark-GTK :done, 2016-06-12, 2016-08-07
 papirus-arc :done, 2016-08-11, 2016-11-27
 papirus-arc-dark :done, 2016-08-11, 2016-11-27
-Papirus :active, after papirus-gtk, 2023-12-01
-Papirus-Dark :active, after papirus-dark-gtk, 2023-12-01
-ePapirus :active, 2016-12-22, 2023-12-01
-Papirus-Light :active, 2017-01-05, 2023-12-01
+Papirus :active, after papirus-gtk, 2025-12-01
+Papirus-Dark :active, after papirus-dark-gtk, 2025-12-01
+ePapirus :done, 2016-12-22, 2025-03-16
+Papirus-Light :active, 2017-01-05, 2025-12-01
 Papirus-Adapta :done, 2017-09-16, 2018-10-14
 Papirus-Adapta-Nokto :done, 2017-09-19, 2018-10-14
-ePapirus-Dark :active, 2021-08-12, 2023-12-01
+ePapirus-Dark :done, 2021-08-12, 2025-03-16
 ```
 
 **[Aug 15, 2015]**
@@ -99,6 +99,14 @@ Added two icon themes into [papirus-icon-theme-kde](https://github.com/PapirusDe
 
 - Added ePapirus-Dark to support dark theme for [Pantheon Desktop](https://en.wikipedia.org/wiki/Elementary_OS#Pantheon_desktop_environment).
 
+**[Mar 15, 2025]**
+
+- Added separated directories for 22px and 24px symbolic icons.
+
+**[Mar 16, 2025]**
+
+- ePapirus and ePapirus-Dark icon themes were removed [#3979](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/pull/3979)
+
 ## Visual history
 
 This chart is an attempt to visualize the complex development history of this project.
@@ -109,23 +117,23 @@ flowchart LR
 subgraph s01["papirus-suite"]
 	subgraph p01["kde-pack"]
 		n01("papirus\n")
-		n01 --> n03("papirus-dark\n")
-		n01 --> n02("papirus-black-panel\n")
+		n01 --> n03("papirus-dark")
+		n01 --> n02("papirus-black-panel")
 		n02 --> n09>"Discontinued in May 30, 2016"]
 	end
 
 	subgraph p02["gtk-icons"]
-		n05("Papirus-GTK\n")
-		n05 --> n06("Papirus-Dark-GTK\n")
+		n05("Papirus-GTK")
+		n05 --> n06("Papirus-Dark-GTK")
 		n01 -.-> n05
 	end
 end
 
 
 subgraph s02["papirus-icon-theme-kde"]
-	n10("papirus\n")
-	n10 --> n12("papirus-dark\n")
-	n10 --> n13("papirus-arc\n")
+	n10("papirus")
+	n10 --> n12("papirus-dark")
+	n10 --> n13("papirus-arc")
 	n10 --> n14("papirus-arc-dark")
 	n13 --> n19>"Discontinued in Nov 27, 2016"]
 	n14 --> n19
@@ -137,9 +145,9 @@ n03 --> n12
 
 
 subgraph s03["papirus-icon-theme-gtk"]
-	n25("Papirus-GTK\n")
-	n25 --> n26("Papirus-Dark-GTK\n")
-	n25 --> n27("Papirus-Arc-Dark-GTK\n")
+	n25("Papirus-GTK")
+	n25 --> n26("Papirus-Dark-GTK")
+	n25 --> n27("Papirus-Arc-Dark-GTK")
 	n27 --> n29>"Discontinued in Aug 7, 2016"]
 end
 
@@ -153,15 +161,17 @@ n06 --> n26
   
 
 subgraph s04["papirus-icon-theme"]
-	n31("Papirus\n")
+	n31("Papirus")
 	n31 --> n32("ePapirus")
 	n31 --> n33("ePapirus-Dark")
-	n31 --> n34("Papirus-Dark\n")
-	n31 --> n35("Papirus-Light\n")
-	n31 --> n36("Papirus-Adapta\n")
-	n31 --> n37("Papirus-Adapta-Nokto\n")
+	n31 --> n34("Papirus-Dark")
+	n31 --> n35("Papirus-Light")
+	n31 --> n36("Papirus-Adapta")
+	n31 --> n37("Papirus-Adapta-Nokto")
 	n36 --> n39>"Discontinued in Oct 14, 2018"]
 	n37 --> n39
+	n32 --> n40>"Discontinued in Mar 16, 2025"]
+	n33 --> n40
 end
 
 
