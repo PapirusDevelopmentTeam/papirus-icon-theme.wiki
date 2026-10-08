@@ -58,7 +58,7 @@ You can have more than one grid active at a time in Inkscape. Choose _File → D
 
 I like to work with an additional grid aligned to half-pixels for really fine work, and I edit the more normal one-pixel grid so it has its major lines either every 4 or every 8 pixel, and so that there's one major line intersection in the middle of the icon. The half-pixel grids allow me to lay out one-pixel width lines with the Bezier tool, and sometimes allow me to snap shapes to nice points when downscaling.
 
-For the 22 pixel icon in the example above, I've se the origin of pixel-aligned grid by (-1, -1) and set its major lines to every 4 pixels so it's the same grid as the very similar 24 pixel icon. I don't offset the origin of the 1-pixel grid for any other size of icon because most don't need that trick, but I do use power-of-2 (doubling) major lines on everything so that I know where I am, and where a point is likely to end up if the icon was scaled down to a smaller power of two.
+For the 22 pixel icon in the example above, I've set the origin of pixel-aligned grid by (-1, -1) and set its major lines to every 4 pixels so it's the same grid as the very similar 24 pixel icon. I don't offset the origin of the 1-pixel grid for any other size of icon because most don't need that trick, but I do use power-of-2 (doubling) major lines on everything so that I know where I am, and where a point is likely to end up if the icon was scaled down to a smaller power of two.
 
 I tend to implement the half-pixel grid as an extra 1-pixel grid of dots, starting at an origin of (-0.5, -0.5), and with majors of (size of icon + 1) since they don't matter. That way, you see pixel centres as dots.
 
